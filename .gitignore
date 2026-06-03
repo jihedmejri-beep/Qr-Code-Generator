@@ -1,0 +1,23 @@
+# Compiled binary
+qr_generator
+# Object files
+*.o
+*.a
+# Dependency files
+*.d
+# Generated output images
+output/*.png
+output/*.ppm
+output/*.bmp
+# Build directories
+build/
+bin/
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+# OS files
+.DS_Store
+Thumbs.db
